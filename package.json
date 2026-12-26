@@ -1,0 +1,50 @@
+{
+  "name": "bloxd.js",
+  "version": "0.1.0",
+  "description": "Unofficial Bloxd.io client library for Node.js — HTTP API + WebSocket bot client, guest sessions and session import, no browser required.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "examples",
+    "PROTOCOL.md",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node test/unit.test.mjs && node test/bot-unit.test.mjs && node test/schema.test.mjs && node test/protocol-coverage.test.mjs",
+    "test:live": "node test/live.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bloxd",
+    "bloxd.io",
+    "bot",
+    "api",
+    "client",
+    "websocket",
+    "colyseus",
+    "game",
+    "unofficial"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naoano0415/bloxd.js.git"
+  },
+  "homepage": "https://github.com/naoano0415/bloxd.js#readme",
+  "bugs": {
+    "url": "https://github.com/naoano0415/bloxd.js/issues"
+  }
+}
